@@ -59,3 +59,8 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+
+# Local technical video production
+/InterviewTechVideo/
+/DraculasBox/Atlas/
+
