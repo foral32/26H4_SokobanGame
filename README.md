@@ -4,7 +4,7 @@
 
 项目包含四个章节、玩家关卡编辑器，以及正式关卡编排与作品演示工具。
 
-![Unity Play 模式中的主菜单：右侧为作品演示，右下角为正式关卡编辑入口](Document/Images/Readme/main-menu.png)
+![Unity Play 模式中的主菜单：右侧为作品演示，右下角为正式关卡编辑入口](Document/Images/Readme/main-menu.gif)
 
 ## 打开与体验
 
@@ -32,7 +32,20 @@
 
 **目标是让吸血鬼进入没有受光的棺材。** 箱子既是障碍，也是可以搬动的遮蔽物；推动它们，会同时改变通路和安全区域。
 
-![实机动图：移动两个箱子，让阴影接力形成通往棺材的路线](Document/Images/Readme/shadow-relay.gif)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Document/Images/Readme/gameplay-sunlight.gif" alt="实机动图：阳光关卡与阴影接力" width="100%" />
+      <br>
+      <sub><b>阳光关卡</b>：利用箱子背光侧的两格阴影接力通行，走进光里可按 Z 撤销。</sub>
+    </td>
+    <td width="50%">
+      <img src="Document/Images/Readme/gameplay-dual-echo.gif" alt="实机动图：双边照应关卡" width="100%" />
+      <br>
+      <sub><b>双边照应</b>：箱子、四向灯与压力板门配合，同时改变通路与光路。</sub>
+    </td>
+  </tr>
+</table>
 
 | 元素 | 规则 |
 | --- | --- |
@@ -50,7 +63,7 @@
 
 从主菜单进入「关卡创作」，新建关卡，或使用「草稿预设」「复制主线」「导入」作为起点。「复制主线」会先打开章节与关卡选择，不会修改正式关卡。
 
-![玩家关卡编辑器：左右键绘制与擦除、选择移动，以及可扩展的网格画布](Document/Images/Readme/level-editor.jpg)
+![玩家关卡编辑器：左右键绘制与擦除、选择移动，以及可扩展的网格画布](Document/Images/Readme/level-editor.gif)
 
 ### 制作一关
 
@@ -83,7 +96,7 @@
 
 主菜单右下角「编辑正式关卡」用于维护项目实际使用的章节目录。它与玩家关卡编辑器共用棋盘编辑能力，并增加章节、顺序、主支线和写回工程功能。
 
-![正式关卡编排：横排主线、上下支线与写回工程入口](Document/Images/Readme/campaign-editor.jpg)
+![正式关卡编排：横排主线、上下支线与写回工程入口](Document/Images/Readme/showcase-campaign-editor.gif)
 
 | 制作需求 | 操作 |
 | --- | --- |
@@ -107,12 +120,32 @@
 
 主菜单右侧「作品演示！」打开游戏内演示窗口，使用实际 Unity 录制片段介绍项目。可以先了解功能，再关闭窗口亲自操作。
 
-![作品演示窗口：四个页签、左侧实机视频与右侧图文说明](Document/Images/Readme/showcase.png)
+![作品演示窗口：四个页签、左侧实机视频与右侧图文说明](Document/Images/Readme/showcase-ui.gif)
 
 - **README**：项目简介、演示用法与作者署名。
 - **关卡设计**：吸血鬼与光影的核心规则、箱影接力、推移光源、开门与遮光、镜面反射。
 - **关卡编辑器**：绘制与选择、随时试玩、求解与回放、草稿预设、正式关卡编排、从自定义关卡到工程写回。
 - **产品打磨**：动作与撤销反馈、主题与界面交互、章节完成流程。
+
+<table>
+  <tr>
+    <td width="33%">
+      <img src="Document/Images/Readme/polish-motion-feedback.gif" alt="动效与反馈设计" width="100%" />
+      <br>
+      <sub><b>动效与反馈设计</b>：行走和推动的挤压与回弹，以及踩进光内的死亡特效与撤销提示。</sub>
+    </td>
+    <td width="33%">
+      <img src="Document/Images/Readme/polish-ui-themes.gif" alt="UI 美学打磨" width="100%" />
+      <br>
+      <sub><b>UI 美学打磨</b>：统一的界面交互反馈，可在设置界面切换不同配色主题。</sub>
+    </td>
+    <td width="33%">
+      <img src="Document/Images/Readme/polish-flow-vfx.gif" alt="流程特效反馈" width="100%" />
+      <br>
+      <sub><b>流程特效反馈</b>：圆形幕布转场，以及整章主线完成时的节点弹跳与粒子特效。</sub>
+    </td>
+  </tr>
+</table>
 
 四个页签共 15 页。首次打开显示 [README 首页](Document/Images/Readme/showcase-intro.png)。点击页签或按 **Tab** 切换分类，左右箭头翻页，**空格** 暂停 / 播放，**Esc** 关闭。
 
